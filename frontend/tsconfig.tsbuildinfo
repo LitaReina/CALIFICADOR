@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/api/client.ts","./src/components/Layout.tsx","./src/context/AppContext.tsx","./src/pages/AnswerKeyPage.tsx","./src/pages/GradeStudents.tsx","./src/pages/Home.tsx","./src/pages/Reports.tsx","./src/pages/TemplateBuilder.tsx","./src/types/index.ts"],"version":"5.9.3"}

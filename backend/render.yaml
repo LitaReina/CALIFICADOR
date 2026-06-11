@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: calificador-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: calificador-data
+      mountPath: /data
+      sizeGB: 1
